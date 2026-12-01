@@ -4,7 +4,7 @@ if __name__ =='__main__':
     numbers=[5,6,2,3,4,4]
     min_output= min_num(numbers)
     print ("min_number",min_output)
-    min_num([-1,-2,-3,-4])
+    min_num([-1,-2,-3,-4,-5])
     max_output= max_number(numbers)
     print("max_number",max_output)
 
