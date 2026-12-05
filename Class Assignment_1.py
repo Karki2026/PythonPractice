@@ -40,7 +40,7 @@ else:
 Count the frequency of each character in a string.
 Example: Input: “hello” Output: h:1 e:1 l:2 o:1
 """
-string =("Hello")
+string = ("Hello")
 frequency = {}
 for char in string:
     if char in frequency:
@@ -72,3 +72,36 @@ for num in numbers:
     if num not in unique:
         unique.append(num)
 print (unique)
+
+"""Q7
+Find the second largest number in a list.
+Example: Input: [10,20,5,30,25] Output: 25
+"""
+
+
+numbers = [10, 20, 5, 30, 25]
+largest = numbers[0]
+second_largest = numbers[0]
+for num in numbers:
+    if num > largest:
+        second_largest = largest
+        largest = num
+    elif num > second_largest and num != largest:
+        second_largest = num
+print(second_largest)
+
+"""Q8
+Find all duplicate elements in a list.
+Example: Input: [1,2,3,2,4,5,1] Output: [1,2]
+"""
+
+numbers = [1, 2, 3, 2, 4, 5, 1]
+duplicates = []
+unique_numbers = []
+for num in numbers:
+    if num in unique_numbers:
+        if num not in duplicates:
+            duplicates.append(num)
+    else:
+        unique_numbers.append(num)
+print (duplicates)
