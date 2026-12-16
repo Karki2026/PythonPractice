@@ -21,7 +21,7 @@ for char in string:
         print ("First non-repeating character:", char)
         break
     else:
-        print("No non-repeating character found")
+        print("------------No non-repeating character found--------")
 
 
 """Q3
