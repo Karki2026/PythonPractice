@@ -49,7 +49,7 @@ def view_inventory():
 
     print(f"{'ID':<5}{'Product':<28}{'Category':<12}{'Stock':<10}")
 
-    print("-" * 60)
+    print("---" * 60)
 
     for product in products:
         print(

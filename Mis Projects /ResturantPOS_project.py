@@ -669,11 +669,11 @@ def main():
             order_history()
 
         elif choice == "8":
-            print("Thank you for using Restaurant POS!")
+            print("Thank you for using Restaurant POS !")
             break
 
         else:
-            print("Invalid selection. Try again.")
+            print("Wrong Selection. Try again.")
 
 
 # ==========================================

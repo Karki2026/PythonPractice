@@ -623,7 +623,7 @@ def checkout():
 
 def sales_report():
 
-    print("\n========== SALES REPORT ==========")
+    print("\n==== SALES REPORT =====")
 
     if not data["sales"]:
         print("No sales transactions found.")
@@ -666,7 +666,7 @@ def sales_report():
 
 def category_sales_report():
 
-    print("\n========== CATEGORY SALES ==========")
+    print("\n====== CATEGORY SALES ========")
 
     category_sales = {}
 
@@ -691,7 +691,7 @@ def category_sales_report():
             )
 
     if not category_sales:
-        print("No category sales available.")
+        print("Category sale is not available.")
         return
 
     for category, amount in sorted(

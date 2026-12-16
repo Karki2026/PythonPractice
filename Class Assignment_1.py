@@ -349,7 +349,7 @@ def top_occurring(items):
   counts = Counter(items)
   return max(counts, key=counts.get)
 nums = [1, 2, 2, 3, 3, 3, 4]
-print(top_occurring(nums))
+print('-------',top_occurring(nums),'-----------')
 
 
 
