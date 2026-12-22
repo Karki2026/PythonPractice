@@ -147,7 +147,7 @@ def category_sales():
         key=sales_by_category.get
     )
 
-    print("\nHighest Selling Category:", highest_category)
+    print("\nHighest Selling Category is:", highest_category)
 
     print(
         "Total Sales:",
@@ -159,7 +159,7 @@ def category_sales():
 
 def sales_percentage():
 
-    print("\n========== CATEGORY SALES PERCENTAGE ==========")
+    print("\n====== CATEGORY SALES PERCENTAGE =====")
 
     sales_by_category = {}
 
@@ -178,7 +178,7 @@ def sales_percentage():
     total_sales = sum(sales_by_category.values())
 
     if total_sales == 0:
-        print("No sales recorded.")
+        print("No sales recorded!")
         return
 
     for category, sales in sales_by_category.items():
@@ -297,11 +297,11 @@ def main():
             financial_report()
 
         elif choice == "7":
-            print("\nThank you for using the system!")
+            print("\nThank you! for using the system!")
             break
 
         else:
-            print("\nInvalid choice. Please select 1-7.")
+            print("\nInvalid choice! Please select 1-7.")
 
 
 # -------------------- RUN PROGRAM --------------------

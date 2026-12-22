@@ -18,7 +18,7 @@ Example: Input: “programming” Output: “p”
 string = input("Enter a string:")
 for char in string:
     if string.count(char) == 1:
-        print ("First non-repeating character:", char)
+        print ("First non repeating character:", char)
         break
     else:
         print("------------No non-repeating character found--------")
@@ -34,9 +34,9 @@ reverse = ""
 for char in string:
     reverse= char + reverse
 if string == reverse:
-    print("True")
+    print("True!")
 else:
-    print("False")
+    print("False!")
 
 
 """Q4
@@ -44,7 +44,7 @@ Count the frequency of each character in a string.
 Example: Input: “hello” Output: h:1 e:1 l:2 o:1
 """
 
-string = ("Hello")
+string = ("Hello!!!")
 frequency = {}
 for char in string:
     if char in frequency:
