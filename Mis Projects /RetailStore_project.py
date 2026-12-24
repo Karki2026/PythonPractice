@@ -707,7 +707,7 @@ def category_sales_report():
     )
 
     print("\nHighest Selling Category:", highest_category)
-    print("Category Revenue:", money(category_sales[highest_category]))
+    print("Category Revenue", money(category_sales[highest_category]))
 
 
 # ==========================================

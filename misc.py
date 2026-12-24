@@ -4,5 +4,5 @@ def top_occurring(items):
     return None
   counts = Counter(items)
   return max(counts, key=counts.get)
-nums = [1, 2, 2, 3, 3, 3, 4,5]
+nums = [1, 2, 2, 3, 3, 3, 4,5,6]
 print(top_occurring(nums))

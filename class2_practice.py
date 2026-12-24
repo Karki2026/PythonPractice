@@ -11,7 +11,7 @@ if __name__ =='__main__':
     target = 5
     find_output= find_occurrances(numbers,target)
     print("occurances",find_output)
-    nums=[10,20,20,30,30,30,40,30]
+    nums=[10,20,20,30,30,30,40,30,40]
     """10:1 
     20:2
     30:4
