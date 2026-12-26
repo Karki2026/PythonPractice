@@ -691,7 +691,7 @@ def category_sales_report():
             )
 
     if not category_sales:
-        print("Sorry! Category sale is not available.")
+        print("Sorry! Category sale is not available")
         return
 
     for category, amount in sorted(
