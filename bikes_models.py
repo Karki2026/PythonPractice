@@ -14,7 +14,7 @@ def add_bike():
     }
     # We use it to add the newly created bike dictionary to the expenses list.
     bikes.append(bike)
-    print ("\n Bike Added successfully!")
+    print ("\n Bike Added successfully!!")
 
 
 

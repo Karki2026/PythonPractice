@@ -17,7 +17,7 @@ def add_expense():
 
     expenses.append(expense)
 
-    print("\nExpense added successfully!")
+    print("\nExpense added successfully.")
 
 
 # Function 2: View Expenses

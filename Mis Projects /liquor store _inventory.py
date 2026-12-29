@@ -297,7 +297,7 @@ def main():
             financial_report()
 
         elif choice == "7":
-            print("\nThank you! for using the system!")
+            print("\nThank you! for using the system.")
             break
 
         else:
