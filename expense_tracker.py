@@ -25,10 +25,10 @@ def view_expenses():
 
     # Check if expenses list is empty
     if not expenses:
-        print("\nNo expenses found.")
+        print("\nNo expenses found!")
         return
 
-    print("\n===== YOUR EXPENSES =====")
+    print("\n==== YOUR EXPENSES ===")
 
     # Loop through every expense
     for expense in expenses:
@@ -71,8 +71,8 @@ while True:
         total_expenses()
 
     elif choice == "4":
-        print("\nThank you for using Expense Tracker!")
+        print("\nThank you for using Expense Tracker")
         break
 
     else:
-        print("\nInvalid option. Please try again.")
+        print("\nInvalid option. Please try again")

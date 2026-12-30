@@ -297,11 +297,11 @@ def main():
             financial_report()
 
         elif choice == "7":
-            print("\nThank you! for using the system.")
+            print("\nThank you! for using the system")
             break
 
         else:
-            print("\nInvalid choice! Please select 1-7.")
+            print("\nInvalid choice! Please select 1-7")
 
 
 # -------------------- RUN PROGRAM --------------------
