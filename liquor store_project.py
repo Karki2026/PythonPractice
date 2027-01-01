@@ -193,7 +193,7 @@ def main():
             category_revenue()
 
         elif choice == "7":
-            print("Thank you for using the system")
+            print("Thank you for using the system!")
             break
 
         else:

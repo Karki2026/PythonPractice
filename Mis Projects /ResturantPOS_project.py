@@ -605,7 +605,7 @@ def order_history():
     print("\n========== ORDER HISTORY ==========")
 
     if not results:
-        print("No orders found.")
+        print("No orders found!")
 
     for order in results:
 

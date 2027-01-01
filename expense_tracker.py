@@ -25,7 +25,7 @@ def view_expenses():
 
     # Check if expenses list is empty
     if not expenses:
-        print("\nNo expenses found!")
+        print("\nNo expenses found")
         return
 
     print("\n==== YOUR EXPENSES ===")
